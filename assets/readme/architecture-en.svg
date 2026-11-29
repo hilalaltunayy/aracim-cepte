@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Aracım Cepte architecture: screens, Zustand store, repository contract, Supabase repository and Supabase">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061321"/><stop offset="1" stop-color="#0B2236"/></linearGradient>
+<radialGradient id="g1" cx="0.9" cy="0" r="0.7"><stop offset="0" stop-color="#35D0C5" stop-opacity="0.18"/><stop offset="1" stop-color="#35D0C5" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="0" cy="1" r="0.6"><stop offset="0" stop-color="#2FAFEA" stop-opacity="0.2"/><stop offset="1" stop-color="#2FAFEA" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.085"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2FAFEA"/><stop offset="1" stop-color="#35D0C5"/></linearGradient>
+<linearGradient id="brandH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2FAFEA"/><stop offset="0.6" stop-color="#35D0C5"/><stop offset="1" stop-color="#F6D58E"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#72CBEA" fill-opacity="0.06"/></pattern>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<linearGradient id="st-blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2FAFEA" stop-opacity="0.75"/><stop offset="0.5" stop-color="#2FAFEA" stop-opacity="0.12"/><stop offset="1" stop-color="#2FAFEA" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-aqua" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35D0C5" stop-opacity="0.75"/><stop offset="0.5" stop-color="#35D0C5" stop-opacity="0.12"/><stop offset="1" stop-color="#35D0C5" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#72CBEA" stop-opacity="0.75"/><stop offset="0.5" stop-color="#72CBEA" stop-opacity="0.12"/><stop offset="1" stop-color="#72CBEA" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6D58E" stop-opacity="0.75"/><stop offset="0.5" stop-color="#F6D58E" stop-opacity="0.12"/><stop offset="1" stop-color="#F6D58E" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9B5F7" stop-opacity="0.75"/><stop offset="0.5" stop-color="#C9B5F7" stop-opacity="0.12"/><stop offset="1" stop-color="#C9B5F7" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-mint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9EE6C9" stop-opacity="0.75"/><stop offset="0.5" stop-color="#9EE6C9" stop-opacity="0.12"/><stop offset="1" stop-color="#9EE6C9" stop-opacity="0.45"/></linearGradient>
+</defs>
+<clipPath id="clip"><rect width="1280" height="400" rx="24"/></clipPath>
+<g clip-path="url(#clip)">
+<rect width="1280" height="400" fill="url(#bg)"/><rect width="1280" height="400" fill="url(#g1)"/>
+<rect width="1280" height="400" fill="url(#g2)"/><rect width="1280" height="400" fill="url(#dots)"/>
+<text x="48" y="52" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" font-weight="600" fill="#35D0C5" text-anchor="start" letter-spacing="4">ARCHITECTURE &amp; DATA FLOW</text>
+<line x1="254" y1="140.0" x2="286" y2="140.0" stroke="#72CBEA" stroke-opacity="0.35" stroke-dasharray="3 4"/>
+<line x1="254" y1="156.0" x2="286" y2="156.0" stroke="#35D0C5" stroke-opacity="0.35" stroke-dasharray="3 4"/>
+<circle r="4" fill="#72CBEA"><animateMotion dur="1.2s" begin="0.0s" repeatCount="indefinite" path="M254,140.0 L286,140.0"/></circle>
+<circle r="4" fill="#35D0C5"><animateMotion dur="1.2s" begin="1.3s" repeatCount="indefinite" path="M286,156.0 L254,156.0"/></circle>
+<line x1="500" y1="140.0" x2="532" y2="140.0" stroke="#72CBEA" stroke-opacity="0.35" stroke-dasharray="3 4"/>
+<line x1="500" y1="156.0" x2="532" y2="156.0" stroke="#35D0C5" stroke-opacity="0.35" stroke-dasharray="3 4"/>
+<circle r="4" fill="#72CBEA"><animateMotion dur="1.2s" begin="0.3s" repeatCount="indefinite" path="M500,140.0 L532,140.0"/></circle>
+<circle r="4" fill="#35D0C5"><animateMotion dur="1.2s" begin="1.6s" repeatCount="indefinite" path="M532,156.0 L500,156.0"/></circle>
+<line x1="746" y1="140.0" x2="778" y2="140.0" stroke="#72CBEA" stroke-opacity="0.35" stroke-dasharray="3 4"/>
+<line x1="746" y1="156.0" x2="778" y2="156.0" stroke="#35D0C5" stroke-opacity="0.35" stroke-dasharray="3 4"/>
+<circle r="4" fill="#72CBEA"><animateMotion dur="1.2s" begin="0.6s" repeatCount="indefinite" path="M746,140.0 L778,140.0"/></circle>
+<circle r="4" fill="#35D0C5"><animateMotion dur="1.2s" begin="1.9s" repeatCount="indefinite" path="M778,156.0 L746,156.0"/></circle>
+<line x1="992" y1="140.0" x2="1024" y2="140.0" stroke="#72CBEA" stroke-opacity="0.35" stroke-dasharray="3 4"/>
+<line x1="992" y1="156.0" x2="1024" y2="156.0" stroke="#35D0C5" stroke-opacity="0.35" stroke-dasharray="3 4"/>
+<circle r="4" fill="#72CBEA"><animateMotion dur="1.2s" begin="0.8999999999999999s" repeatCount="indefinite" path="M992,140.0 L1024,140.0"/></circle>
+<circle r="4" fill="#35D0C5"><animateMotion dur="1.2s" begin="2.2s" repeatCount="indefinite" path="M1024,156.0 L992,156.0"/></circle>
+<rect x="40" y="92" width="214" height="112" rx="16" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="40" y="92" width="214" height="112" rx="16" fill="url(#glass)" stroke="url(#st-sky)" stroke-width="1.3"/>
+<line x1="56" y1="93" x2="238" y2="93" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="58" y="122" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12.5" font-weight="600" fill="#72CBEA" text-anchor="start" >src/app</text>
+<text x="58" y="150" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#EAFBFF" text-anchor="start" >Expo Router screens</text>
+<text x="58" y="176" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8FB3C4" text-anchor="start" >Routes never call SQL</text>
+<rect x="286" y="92" width="214" height="112" rx="16" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="286" y="92" width="214" height="112" rx="16" fill="url(#glass)" stroke="url(#st-blue)" stroke-width="1.3"/>
+<line x1="302" y1="93" x2="484" y2="93" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="304" y="122" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12.5" font-weight="600" fill="#2FAFEA" text-anchor="start" >src/store</text>
+<text x="304" y="150" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#EAFBFF" text-anchor="start" >Zustand store</text>
+<text x="304" y="176" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8FB3C4" text-anchor="start" >Active vehicle · hydration</text>
+<rect x="532" y="92" width="214" height="112" rx="16" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="532" y="92" width="214" height="112" rx="16" fill="url(#glass)" stroke="url(#st-violet)" stroke-width="1.3"/>
+<line x1="548" y1="93" x2="730" y2="93" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="550" y="122" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12.5" font-weight="600" fill="#C9B5F7" text-anchor="start" >src/domain</text>
+<text x="550" y="150" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#EAFBFF" text-anchor="start" >AppRepository</text>
+<text x="550" y="176" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8FB3C4" text-anchor="start" >Entities and contracts</text>
+<rect x="778" y="92" width="214" height="112" rx="16" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="778" y="92" width="214" height="112" rx="16" fill="url(#glass)" stroke="url(#st-aqua)" stroke-width="1.3"/>
+<line x1="794" y1="93" x2="976" y2="93" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="796" y="122" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12.5" font-weight="600" fill="#35D0C5" text-anchor="start" >src/data</text>
+<text x="796" y="150" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#EAFBFF" text-anchor="start" >SupabaseAppRepository</text>
+<text x="796" y="176" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8FB3C4" text-anchor="start" >Mappers · Storage access</text>
+<rect x="1044" y="102" width="176" height="210" rx="18" fill="#35D0C5" fill-opacity="0.06" filter="url(#blur)"/>
+<rect x="1024" y="92" width="216" height="230" rx="18" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="1024" y="92" width="216" height="230" rx="18" fill="url(#glass)" stroke="url(#st-aqua)" stroke-width="1.3"/>
+<line x1="1042" y1="93" x2="1222" y2="93" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<path d="M1048,132 l10,-16 v12 h8 l-10,16 v-12 z" fill="#9EE6C9"/>
+<text x="1074" y="128" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#EAFBFF" text-anchor="start" >Supabase</text>
+<rect x="1042" y="146" width="180" height="28" rx="9" fill="#35D0C5" fill-opacity="0.07" stroke="#35D0C5" stroke-opacity="0.25"/>
+<circle cx="1056" cy="160" r="3.5" fill="#9EE6C9"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="1068" y="165" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C8F2F4" text-anchor="start" >Auth · email/password</text>
+<rect x="1042" y="182" width="180" height="28" rx="9" fill="#35D0C5" fill-opacity="0.07" stroke="#35D0C5" stroke-opacity="0.25"/>
+<circle cx="1056" cy="196" r="3.5" fill="#9EE6C9"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="0.4s" repeatCount="indefinite"/></circle>
+<text x="1068" y="201" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C8F2F4" text-anchor="start" >Postgres + RLS</text>
+<rect x="1042" y="218" width="180" height="28" rx="9" fill="#35D0C5" fill-opacity="0.07" stroke="#35D0C5" stroke-opacity="0.25"/>
+<circle cx="1056" cy="232" r="3.5" fill="#9EE6C9"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="0.8s" repeatCount="indefinite"/></circle>
+<text x="1068" y="237" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C8F2F4" text-anchor="start" >Private Storage bucket</text>
+<rect x="1042" y="254" width="180" height="28" rx="9" fill="#35D0C5" fill-opacity="0.07" stroke="#35D0C5" stroke-opacity="0.25"/>
+<circle cx="1056" cy="268" r="3.5" fill="#9EE6C9"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+<text x="1068" y="273" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C8F2F4" text-anchor="start" >Signed URLs</text>
+<line x1="40" y1="240" x2="992" y2="240" stroke="#72CBEA" stroke-opacity="0.1"/>
+<rect x="40" y="264" width="301" height="74" rx="14" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="40" y="264" width="301" height="74" rx="14" fill="url(#glass)" stroke="url(#st-amber)" stroke-width="1.3"/>
+<line x1="54" y1="265" x2="327" y2="265" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="58" y="294" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" font-weight="600" fill="#F6D58E" text-anchor="start" >src/features</text>
+<text x="58" y="318" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8FB3C4" text-anchor="start" >Notifications · body diagram</text>
+<rect x="365" y="264" width="301" height="74" rx="14" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="365" y="264" width="301" height="74" rx="14" fill="url(#glass)" stroke="url(#st-mint)" stroke-width="1.3"/>
+<line x1="379" y1="265" x2="652" y2="265" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="383" y="294" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" font-weight="600" fill="#9EE6C9" text-anchor="start" >src/shared</text>
+<text x="383" y="318" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8FB3C4" text-anchor="start" >Theme · labels · pure calcs</text>
+<rect x="691" y="264" width="301" height="74" rx="14" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="691" y="264" width="301" height="74" rx="14" fill="url(#glass)" stroke="url(#st-violet)" stroke-width="1.3"/>
+<line x1="705" y1="265" x2="978" y2="265" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="709" y="294" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" font-weight="600" fill="#C9B5F7" text-anchor="start" >AsyncStorage</text>
+<text x="709" y="318" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8FB3C4" text-anchor="start" >Session · prefs · active vehicle</text>
+<circle cx="45" cy="364" r="4" fill="#72CBEA"/>
+<text x="56" y="368" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12" font-weight="500" fill="#72CBEA" text-anchor="start" >→ request</text>
+<circle cx="165" cy="364" r="4" fill="#35D0C5"/>
+<text x="176" y="368" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12" font-weight="500" fill="#35D0C5" text-anchor="start" >← domain model</text>
+<text x="340" y="368" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12" font-weight="400" fill="#72CBEA" text-anchor="start" fill-opacity="0.55">· owner / vehicle scoped queries · RLS</text>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="398.5" rx="24" fill="none" stroke="#72CBEA" stroke-opacity="0.18" stroke-width="1.5"/>
+</svg>
