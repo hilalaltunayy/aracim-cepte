@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="Aracım Cepte features">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061321"/><stop offset="1" stop-color="#0B2236"/></linearGradient>
+<radialGradient id="g1" cx="0.9" cy="0" r="0.7"><stop offset="0" stop-color="#35D0C5" stop-opacity="0.18"/><stop offset="1" stop-color="#35D0C5" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="0" cy="1" r="0.6"><stop offset="0" stop-color="#2FAFEA" stop-opacity="0.2"/><stop offset="1" stop-color="#2FAFEA" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.085"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2FAFEA"/><stop offset="1" stop-color="#35D0C5"/></linearGradient>
+<linearGradient id="brandH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2FAFEA"/><stop offset="0.6" stop-color="#35D0C5"/><stop offset="1" stop-color="#F6D58E"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#72CBEA" fill-opacity="0.06"/></pattern>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<linearGradient id="st-blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2FAFEA" stop-opacity="0.75"/><stop offset="0.5" stop-color="#2FAFEA" stop-opacity="0.12"/><stop offset="1" stop-color="#2FAFEA" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-aqua" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35D0C5" stop-opacity="0.75"/><stop offset="0.5" stop-color="#35D0C5" stop-opacity="0.12"/><stop offset="1" stop-color="#35D0C5" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#72CBEA" stop-opacity="0.75"/><stop offset="0.5" stop-color="#72CBEA" stop-opacity="0.12"/><stop offset="1" stop-color="#72CBEA" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6D58E" stop-opacity="0.75"/><stop offset="0.5" stop-color="#F6D58E" stop-opacity="0.12"/><stop offset="1" stop-color="#F6D58E" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9B5F7" stop-opacity="0.75"/><stop offset="0.5" stop-color="#C9B5F7" stop-opacity="0.12"/><stop offset="1" stop-color="#C9B5F7" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-mint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9EE6C9" stop-opacity="0.75"/><stop offset="0.5" stop-color="#9EE6C9" stop-opacity="0.12"/><stop offset="1" stop-color="#9EE6C9" stop-opacity="0.45"/></linearGradient>
+</defs>
+<clipPath id="clip"><rect width="1280" height="560" rx="24"/></clipPath>
+<g clip-path="url(#clip)">
+<rect width="1280" height="560" fill="url(#bg)"/><rect width="1280" height="560" fill="url(#g1)"/>
+<rect width="1280" height="560" fill="url(#g2)"/><rect width="1280" height="560" fill="url(#dots)"/>
+<text x="48" y="52" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" font-weight="600" fill="#35D0C5" text-anchor="start" letter-spacing="4">WHAT YOU CAN DO</text>
+<rect x="60" y="90" width="340" height="192" rx="18" fill="#35D0C5" fill-opacity="0.06" filter="url(#blur)"/>
+<rect x="40" y="80" width="380" height="212" rx="18" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="40" y="80" width="380" height="212" rx="18" fill="url(#glass)" stroke="url(#st-aqua)" stroke-width="1.3"/>
+<line x1="58" y1="81" x2="402" y2="81" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<rect x="64" y="104" width="60" height="60" rx="16" fill="#35D0C5" fill-opacity="0.08" stroke="#35D0C5" stroke-opacity="0.3"/>
+<rect x="78" y="116" width="24" height="36" rx="5" fill="none" stroke="#35D0C5" stroke-width="2"/>
+<clipPath id="fc72"><rect x="80" y="118" width="20" height="32" rx="3"/></clipPath>
+<rect x="80" width="20" fill="url(#brand)" clip-path="url(#fc72)" y="150" height="0"><animate attributeName="y" values="150;122;122;150" keyTimes="0;0.6;0.85;1" dur="3.5s" repeatCount="indefinite"/><animate attributeName="height" values="0;28;28;0" keyTimes="0;0.6;0.85;1" dur="3.5s" repeatCount="indefinite"/></rect>
+<path d="M102,126 l8,6 v16 a3,3 0 0 1 -6,0 v-8" fill="none" stroke="#35D0C5" stroke-width="2"/>
+<text x="396" y="132" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#35D0C5" text-anchor="end" fill-opacity="0.3">01</text>
+<text x="64" y="204" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#EAFBFF" text-anchor="start" >Fuel, service, expenses</text>
+<text x="64" y="232" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >Log every car expense by category,</text>
+<text x="64" y="253" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >review history with filters</text>
+<rect x="470" y="90" width="340" height="192" rx="18" fill="#2FAFEA" fill-opacity="0.06" filter="url(#blur)"/>
+<rect x="450" y="80" width="380" height="212" rx="18" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="450" y="80" width="380" height="212" rx="18" fill="url(#glass)" stroke="url(#st-blue)" stroke-width="1.3"/>
+<line x1="468" y1="81" x2="812" y2="81" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<rect x="474" y="104" width="60" height="60" rx="16" fill="#2FAFEA" fill-opacity="0.08" stroke="#2FAFEA" stroke-opacity="0.3"/>
+<line x1="484" y1="152" x2="526" y2="152" stroke="#72CBEA" stroke-opacity="0.4"/>
+<rect x="486" width="7" rx="2" fill="#2FAFEA" y="136" height="14"><animate attributeName="height" values="0;14;14" keyTimes="0;0.3;1" dur="3s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="y" values="150;136;136" keyTimes="0;0.3;1" dur="3s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect x="496" width="7" rx="2" fill="#2FAFEA" y="126" height="24"><animate attributeName="height" values="0;24;24" keyTimes="0;0.3;1" dur="3s" begin="0.15s" repeatCount="indefinite"/><animate attributeName="y" values="150;126;126" keyTimes="0;0.3;1" dur="3s" begin="0.15s" repeatCount="indefinite"/></rect>
+<rect x="506" width="7" rx="2" fill="#2FAFEA" y="132" height="18"><animate attributeName="height" values="0;18;18" keyTimes="0;0.3;1" dur="3s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="y" values="150;132;132" keyTimes="0;0.3;1" dur="3s" begin="0.3s" repeatCount="indefinite"/></rect>
+<rect x="516" width="7" rx="2" fill="#35D0C5" y="118" height="32"><animate attributeName="height" values="0;32;32" keyTimes="0;0.3;1" dur="3s" begin="0.44999999999999996s" repeatCount="indefinite"/><animate attributeName="y" values="150;118;118" keyTimes="0;0.3;1" dur="3s" begin="0.44999999999999996s" repeatCount="indefinite"/></rect>
+<text x="806" y="132" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#2FAFEA" text-anchor="end" fill-opacity="0.3">02</text>
+<text x="474" y="204" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#EAFBFF" text-anchor="start" >Monthly report · ₺/km</text>
+<text x="474" y="232" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >Six-month chart, monthly spending</text>
+<text x="474" y="253" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >and a safe cost-per-km calculation</text>
+<rect x="880" y="90" width="340" height="192" rx="18" fill="#F6D58E" fill-opacity="0.06" filter="url(#blur)"/>
+<rect x="860" y="80" width="380" height="212" rx="18" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="860" y="80" width="380" height="212" rx="18" fill="url(#glass)" stroke="url(#st-amber)" stroke-width="1.3"/>
+<line x1="878" y1="81" x2="1222" y2="81" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<rect x="884" y="104" width="60" height="60" rx="16" fill="#F6D58E" fill-opacity="0.08" stroke="#F6D58E" stroke-opacity="0.3"/>
+<g><animateTransform attributeName="transform" type="rotate" values="0 914 118;14 914 118;-14 914 118;8 914 118;0 914 118;0 914 118" keyTimes="0;0.1;0.2;0.3;0.4;1" dur="2.4s" repeatCount="indefinite"/><path d="M902,142 q0,-22 12,-24 q12,2 12,24 l3,4 h-30 z" fill="none" stroke="#F6D58E" stroke-width="2" stroke-linejoin="round"/><circle cx="914" cy="150" r="3.5" fill="#F6D58E"/></g>
+<circle cx="927" cy="121" r="5" fill="#F1A1A7"><animate attributeName="r" values="4;6;4" dur="1.2s" repeatCount="indefinite"/></circle>
+<text x="1216" y="132" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#F6D58E" text-anchor="end" fill-opacity="0.3">03</text>
+<text x="884" y="204" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#EAFBFF" text-anchor="start" >Reminders</text>
+<text x="884" y="232" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >Date and mileage notifications for</text>
+<text x="884" y="253" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >inspection, insurance and service</text>
+<rect x="60" y="328" width="340" height="192" rx="18" fill="#C9B5F7" fill-opacity="0.06" filter="url(#blur)"/>
+<rect x="40" y="318" width="380" height="212" rx="18" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="40" y="318" width="380" height="212" rx="18" fill="url(#glass)" stroke="url(#st-violet)" stroke-width="1.3"/>
+<line x1="58" y1="319" x2="402" y2="319" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<rect x="64" y="342" width="60" height="60" rx="16" fill="#C9B5F7" fill-opacity="0.08" stroke="#C9B5F7" stroke-opacity="0.3"/>
+<path d="M80,352 h18 l10,10 v30 h-28 z" fill="none" stroke="#C9B5F7" stroke-width="2" stroke-linejoin="round"/>
+<path d="M98,352 v10 h10" fill="none" stroke="#C9B5F7" stroke-width="2"/>
+<line x1="85" y1="370" x2="102" y2="370" stroke="#C9B5F7" stroke-opacity="0.6"/>
+<line x1="85" y1="376" x2="98" y2="376" stroke="#C9B5F7" stroke-opacity="0.6"/>
+<rect x="98" y="378" width="16" height="13" rx="3" fill="#0A1C2C" stroke="#9EE6C9" stroke-width="1.8"/>
+<path d="M101,378 v-4 a5,5 0 0 1 10,0 v4" fill="none" stroke="#9EE6C9" stroke-width="1.8"><animate attributeName="stroke-opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/></path>
+<text x="396" y="370" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#C9B5F7" text-anchor="end" fill-opacity="0.3">04</text>
+<text x="64" y="442" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#EAFBFF" text-anchor="start" >Documents</text>
+<text x="64" y="470" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >Keep documents in private storage,</text>
+<text x="64" y="491" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >plan their expiry dates</text>
+<rect x="470" y="328" width="340" height="192" rx="18" fill="#72CBEA" fill-opacity="0.06" filter="url(#blur)"/>
+<rect x="450" y="318" width="380" height="212" rx="18" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="450" y="318" width="380" height="212" rx="18" fill="url(#glass)" stroke="url(#st-sky)" stroke-width="1.3"/>
+<line x1="468" y1="319" x2="812" y2="319" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<rect x="474" y="342" width="60" height="60" rx="16" fill="#72CBEA" fill-opacity="0.08" stroke="#72CBEA" stroke-opacity="0.3"/>
+<rect x="492" y="350" width="24" height="44" rx="11" fill="none" stroke="#72CBEA" stroke-width="1.8"/>
+<rect x="496" y="362" width="16" height="9" rx="3" fill="#72CBEA" fill-opacity="0.25"/>
+<rect x="494" y="352" width="20" height="9" rx="3" fill="#58C49B" fill-opacity="0.8"><animate attributeName="fill" values="#58C49B;#5AB3ED;#BE94E8;#F2A454;#F1747C;#58C49B" dur="6s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<rect x="494" y="373" width="20" height="9" rx="3" fill="#5AB3ED" fill-opacity="0.8"><animate attributeName="fill" values="#5AB3ED;#BE94E8;#F2A454;#F1747C;#58C49B;#5AB3ED" dur="6s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<rect x="494" y="383" width="20" height="9" rx="3" fill="#BE94E8" fill-opacity="0.8"><animate attributeName="fill" values="#BE94E8;#F2A454;#F1747C;#58C49B;#5AB3ED;#BE94E8" dur="6s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<text x="806" y="370" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#72CBEA" text-anchor="end" fill-opacity="0.3">05</text>
+<text x="474" y="442" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#EAFBFF" text-anchor="start" >Body condition · inspection</text>
+<text x="474" y="470" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >Interactive diagram for three body</text>
+<text x="474" y="491" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >types, per-part paint/replace log</text>
+<rect x="880" y="328" width="340" height="192" rx="18" fill="#9EE6C9" fill-opacity="0.06" filter="url(#blur)"/>
+<rect x="860" y="318" width="380" height="212" rx="18" fill="#0A1C2C" fill-opacity="0.6"/>
+<rect x="860" y="318" width="380" height="212" rx="18" fill="url(#glass)" stroke="url(#st-mint)" stroke-width="1.3"/>
+<line x1="878" y1="319" x2="1222" y2="319" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<rect x="884" y="342" width="60" height="60" rx="16" fill="#9EE6C9" fill-opacity="0.08" stroke="#9EE6C9" stroke-opacity="0.3"/>
+<line x1="902" y1="354" x2="902" y2="390" stroke="#9EE6C9" stroke-opacity="0.4" stroke-width="2"/>
+<circle cx="902" cy="356" r="4.5" fill="#9EE6C9" opacity="0.3"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<rect x="912" y="353" width="22" height="6" rx="3" fill="#9EE6C9" fill-opacity="0.35"/>
+<circle cx="902" cy="372" r="4.5" fill="#9EE6C9" opacity="0.3"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+<rect x="912" y="369" width="18" height="6" rx="3" fill="#9EE6C9" fill-opacity="0.35"/>
+<circle cx="902" cy="388" r="4.5" fill="#9EE6C9" opacity="0.3"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle>
+<rect x="912" y="385" width="14" height="6" rx="3" fill="#9EE6C9" fill-opacity="0.35"/>
+<text x="1216" y="370" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#9EE6C9" text-anchor="end" fill-opacity="0.3">06</text>
+<text x="884" y="442" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#EAFBFF" text-anchor="start" >Vehicle history · notes</text>
+<text x="884" y="470" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >Inspection reports, notes and</text>
+<text x="884" y="491" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FB3C4" text-anchor="start" >records ready when you need them</text>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="558.5" rx="24" fill="none" stroke="#72CBEA" stroke-opacity="0.18" stroke-width="1.5"/>
+</svg>
